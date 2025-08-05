@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../estilo_central.css">
+    <link rel="stylesheet" href="../ArquivosCss/login.css">
+</head>
+
+<body>
+    <form>
+    <div class="quadro-login">
+        <h1>LOGIN</h1>
+        <div class="campos">
+            <label for="email-l">Email:</label>
+            <input type="text" placeholder="Email" id="email-l" name="email-l">
+        </div>
+        <div class="campos">
+            <label for="senha">Senha:</label>
+            <input type="password" placeholder="Senha" id="senha" name="senha">
+            <div>
+                <a href="cadastro.html" class="novo">Novo Usuário</a>
+                </div>    
+            <div>
+                <a href="recuperar_senha.html" class="esqueci">Esqueci minha senha</a>
+            </div>
+        </div>
+        <input type="submit" class="botao-login"
+        value="ENTRAR" 
+        onclick="logar(); return false"  >
+    </div> 
+    </form>
+    
+</body>
+<script>
+    function logar(){
+        var email = document.getElementById('email-l').value;
+        var senha = document.getElementById('senha').value;
+
+        if(email == '') {
+            alert('Preencha o campo Email.');
+            document.getElementById("email-l").focus();
+            return false
+        }
+        if(senha == '') {
+            alert('Preencha o campo Senha.');
+            document.getElementById("senha").focus();
+            return false
+        }
+        if (email !="" && senha !="")
+            location.href="tela_principal.html"
+
+    }
+</script>
+</html>

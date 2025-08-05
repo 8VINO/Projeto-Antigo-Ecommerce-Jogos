@@ -1,0 +1,121 @@
+*{
+    font-family: "Handjet", sans-serif;
+    font-weight: 800;
+    div h3{
+        font-size: 28px;
+        
+    }
+    div h2{
+        font-size: 30px;
+    }
+}
+
+.tituloT1{
+    display: flex;
+    background-color: #c7d5e0;
+    width: 100%;
+    border: 20px;
+    position: static;
+    margin-top: 12%;
+    top: 0%;
+    color: #2a475e;
+    border: 20px solid #66c0f4;
+    padding: 20px 0px 20px 0px;
+    font-family: "Handjet", sans-serif;
+    h1{
+        font-size: 50px;
+    }
+}
+.linha1{
+    margin-top: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.linha2{
+        margin-top: 5%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+}
+.linha3{
+    margin-top: 5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
+
+
+.co-jogo{
+    display: block;
+    background-color: #c7d5e0;
+    padding: 20px;
+    
+}
+.co-jogo:hover{
+    img{
+        border: 10px solid #1b2838 ;
+    }
+}
+
+
+.item-adicionado{
+    width: 50%;
+    padding: 16px 0px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #66c0f4;
+    cursor: pointer;
+    background-color: #171a21;
+    float: right;
+    font-size: 20px;
+}
+
+.promocao img{
+    width: 200px;
+    height: 200px;
+    right: 0%;
+    top: 70%;
+    position: fixed;
+    color: black;
+    border-radius: 100px;
+    line-height: 100px;
+    
+}
+.promocao img:hover{
+    cursor: pointer ;
+    box-shadow: 1px 1px 1000px 400px;
+    transition: 2s;
+
+}
+.promocao:hover h2{
+    display: block;
+} 
+h3{
+    font-size: x-large;
+}
+.texto_promocao{
+    
+    width: 200px;
+    height: 200px;
+    right: 0%;
+    top: 50%;
+    position: fixed;
+    color: rgb(255, 255, 255);
+    border-radius: 100px;
+    line-height: 50px;
+    h2{
+        font-size: 40px;
+        text-align: center;
+        display: none;
+    }
+}

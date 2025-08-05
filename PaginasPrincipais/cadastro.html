@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="../estilo_central.css">
+    <link rel="stylesheet" href="../ArquivosCss/cadastro.css">
+</head>
+
+<body>
+<header class="cabecalho">
+    <div class="item1-ca">
+        <div class="logo-c"><img src="../Imagens/logoc.png" alt="" srcset="">
+        </div>
+        <div class="titulo-c">
+            <h1>BEM-VINDO!</h1>
+        </div>
+        <div class="logo-c"><img src="../Imagens/logoc.png" alt="" srcset="">
+        </div>
+    </div>
+    <div class="item2-ca">
+        <div class="seta-e">
+            <a href="login.html"><img src="../Imagens/seta-e.png" alt="" srcset=""></a>
+        </div>
+        <div class="seta-d">
+            <a href=""><img src="../Imagens/seta-d.png" alt="" srcset=""></a>
+        </div>
+    </div>
+    
+</header>
+<div class="space-c"></div>
+    <form action="tela_principal.html" id="meuforms" onsubmit="return cadastro();">
+
+        <div class="quadro-cadastro">
+            <h1>Cadastro</h1>
+            <div class="preencha">
+                <label for="nome-c">Nome: </label>
+                <input type="text" placeholder="Digite seu nome" id="nome-c">
+            </div>
+            <div class="preencha">
+                <label for="email-c">Email: </label>
+                <input type="text" placeholder="Digite seu Email" id="email-c">
+            </div>
+            <div class="preencha">
+                <label for="senha-c">Senha: </label>
+                <input type="password" placeholder="Digite sua senha" id="senha-c">
+            </div>
+            <div class="preencha">
+                <label for="confirme">Confirme sua Senha: </label>
+                <input type="password" placeholder="Digite sua senha" id="confirme">
+            </div>
+            <div class="preencha">
+                <div class="opcoes">
+                    <h4>Sexo:</h4>
+                    
+                    <label for="masculino">Masculino:</label><br>
+                    <input type="radio" id="masculino" name="opcao" value="1">
+                    
+                    <label for="feminino">Feminino:</label><br>
+                    <input type="radio" id="feminino" name="opcao" value="2">
+
+                    
+                    <label for="outro">Outro:</label><br>
+                    <input type="radio" id="outro" name="opcao" value="3">
+
+                    <label for="areadetexto">Observação (opcional):</label>
+                    <textarea name="areadetexto" id="areadetexto"></textarea>
+                </div>
+            </div>
+            <div class="botao-reset">
+                <input type="reset" class="limpar" value="Limpar">
+            </div>
+            <input type="submit" value="Cadastrar" class="cadastrar">
+        </div>
+
+    </form>
+
+    <script>
+        function cadastro() {
+            var nome = document.getElementById('nome-c').value;
+            var email = document.getElementById('email-c').value;
+            var senha = document.getElementById('senha-c').value;
+            var confirme = document.getElementById('confirme').value;
+            var masculino = document.getElementById('masculino').checked;
+            var feminino = document.getElementById('feminino').checked;
+            var outro = document.getElementById('outro').checked;
+
+            if (nome == '') {
+                alert('Preencha o campo Nome.');
+                document.getElementById("nome-c").focus();
+                return false;
+            }
+            if (email == '') {
+                alert('Preencha o campo Email.');
+                document.getElementById("email-c").focus();
+                return false;
+            }
+            if (senha == '') {
+                alert('Preencha o campo Senha.');
+                document.getElementById("senha-c").focus();
+                return false;
+            }
+            if (confirme == '' || confirme !== senha) {
+                alert('Confirme sua senha corretamente.');
+                document.getElementById("confirme").focus();
+                return false;
+            }
+            if (!masculino && !feminino && !outro) {
+                alert('Informe o seu sexo.');
+                document.getElementById("masculino").focus();
+                return false;
+            }
+
+            alert('Cadastro realizado com sucesso!');
+            return true; 
+        }
+    </script>
+</body>
+
+</html>

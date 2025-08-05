@@ -1,0 +1,132 @@
+@font-face{
+    font-family: 'gamesM';
+    src:url(../Fontes/Silkscreen-Bold.ttf) format('truetype')}
+
+
+.quadro-cadastro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 35px 0px 35px;
+    background: #171a21;
+    border-radius: 20px;
+    box-shadow: 0px 10px 40px black;
+    
+}
+.quadro-cadastro h1{
+    color: #66c0f4;
+    font-family: 'gamesMa', sans-serif;
+    font-weight: 800;
+    margin: 0;
+}
+
+.preencha{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 5px;
+    width: 100%;
+}
+.opcoes textarea{
+    display: block;
+    padding: 50px;
+}
+.preencha input{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background:#c7d5e0;
+    color: #2a475e;
+    font-size: 12pt;
+    box-shadow: 0px 10px 40px rgb(78, 64, 64);
+    outline: none;
+}
+.preencha label{
+        color: #c7d5e0;
+        margin-bottom: 10px;
+        font-family: 'gamesMi';
+}
+.preencha input::placeholder{
+    color: #2a475e;
+    font-family: 'gamesMi';
+}
+.cadastrar{
+    width: 100%;
+    padding: 16px 0px;
+    margin: 25px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #2a475e;
+    cursor: pointer;
+    box-shadow: 0px 10px 100px 1px #2a475e;
+    font-family: 'gamesMi';
+}
+.limpar{
+    width: 100px;
+    margin-top: 20px;
+    padding: 10px 0px;
+    margin: 20x 20px 10px 200px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #2a475e;
+    cursor: pointer;
+    box-shadow: 0px 10px 100px 10px #2a475e;
+    float: left;
+    margin-left: auto;
+    font-family: 'gamesMi';
+    
+
+}
+.botao-reset{
+    width: 100%;
+}
+.opcoes h4{
+    margin-bottom: 10px;
+    color: #c7d5e0;
+    font-family: 'gamesMi';
+}
+.space-c{
+    height: 300px;
+}
+.seta-e{
+    img{
+        height: 100%;
+        width: 100%;
+    }
+    height: 50px;
+    width: 60px;
+    position: relative;
+    float: left;
+    
+}
+.seta-d{
+   
+        img{
+            height: 100%;
+            width: 100%;
+            
+        }
+    height: 50px;
+    position: relative;
+    float: right;
+    
+}
+.limpar{
+    background: #2a475e;
+    color: #66c0f4;
+}
+.cadastrar{
+    background: #66c0f4;
+    color: #171a21;
+}

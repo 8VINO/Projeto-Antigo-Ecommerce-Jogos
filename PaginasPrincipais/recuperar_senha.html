@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Senha</title>
+    <link rel="stylesheet" href="../estilo_central.css">
+    <link rel="stylesheet" href="../ArquivosCss/recuperar_senha.css">
+</head>
+
+<body>
+    <form>
+    <div class="quadro-recsenha">
+        <h1>RECUPERAR SENHA</h1>
+        <div class="campos">
+            <label for="usuario">Email:</label>
+            <input type="email" placeholder="Digite seu email" id="email-re" name="email-re">
+        </div>
+        <input type="submit" class="botao-login"
+        value="ENVIAR" 
+        onclick="logar(); return false"  >
+    </div> 
+    </form>
+    
+</body>
+<script>
+    function logar(){
+        var email = document.getElementById('email-re').value;
+
+        if(email == '') {
+            alert('Preencha o campo Email.');
+        }
+        
+        else{
+            alert('Senha enviada para o e-mail informado!');
+            location.href="login.html"
+        }
+    }
+    
+</script>
+</html>

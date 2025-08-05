@@ -1,0 +1,105 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@100..900&display=swap');
+@font-face {
+    font-family: 'gamesMi';
+    src:url(Fontes/Silkscreen-Regular.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'gamesMa';
+    src:url(Fontes/Silkscreen-Bold.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.paleta{
+   color:
+        #171a21
+        #66c0f4
+        #1b2838 
+        #2a475e
+        #c7d5e0
+}
+body{
+    background: #2a475e ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.cabecalho{
+    border: 10px solid #66c0f4;
+    width: 100%;
+    background: #c7d5e0;
+    position: fixed;
+    top: 0%;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.logo-c{
+    img{
+        height: 100%;
+    }
+    height: 100px;
+    display: flex;
+}
+.titulo-c{
+    margin-top: 30px;
+    margin-inline: auto;
+    h1{
+        color: #66c0f4;
+        font-family: 'gamesMa';
+    }
+    
+}
+.carrinho-c{
+    img{
+        height: 100%;
+    }
+    height: 100px;
+    margin-left: 50px;
+    
+    
+}
+.item1-ca{
+        border: 10px;
+        width: 100%;
+        height: 100%;
+        display: flex;
+    
+}
+.item2-ca{
+    border: 10px;
+    width: 100%;
+    height: 100%;
+    display: block;
+    
+    
+}
+.sair{
+    position: relative;
+    float: left;
+    
+    
+}
+.linksdoC{
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'gamesMi';
+    background-color: #66c0f4;
+}
+.sobre{
+   position: relative;
+   float: right;
+   
+}

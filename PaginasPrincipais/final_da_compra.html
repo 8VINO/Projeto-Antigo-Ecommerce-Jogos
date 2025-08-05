@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final da Compra</title>
+    <link rel="stylesheet" href="../estilo_central.css">
+    <link rel="stylesheet" href="../ArquivosCss/final_da_compra.css">
+</head>
+
+
+<body>
+    <header class="cabecalho">
+        <div class="item1-ca">
+            <div class="logo-c"><a href="tela_principal.html"><img src="../Imagens/logoc.png" alt="" srcset=""></a>
+            </div>
+            <div class="titulo-c">
+                <h1>UNIGAMES</h1>
+            </div>
+            <div class="carrinho-c"><a href="carrinho.html"><img src="../Imagens/carrinho.png" alt="" srcset=""></a>
+            </div>
+        </div>
+        <div class="item2-ca">
+            <div class="sair">
+                <a href="login.html" class="linksdoC">Sair</a>
+            </div>
+            <div class="sobre">
+                <a href="sobre.html" class="linksdoC">Sobre</a>
+            </div>
+        </div>
+        
+    </header>
+    <div class="titulo_final">
+        <div><h1>FINALIZAMENTO DE COMPRA: </h1></div>
+    </div>
+
+    <div class="container_geral">
+        <div class="dados" id="borda-dados">
+            <div><h2>DADOS DO PAGANTE</h2></div>
+            <div class="dados">
+                <label for="nome-f"><h3>Nome:</h3></label>
+                <input type="text" placeholder="Nome completo ou razão social" id="nome-f">
+            </div>
+            <div class="dados">
+                <label for="email-f"><h3>Email: </h3></label>
+                <input type="email" placeholder="Digite seu Email" id="email-f">
+            </div>
+            <div class="dados">
+                <label for="cpf"><h3>CPF: </h3></label>
+                <input type="number" placeholder="CPF ou CNPJ" id="cpf">
+            </div>
+            <div class="dados">
+                <label for=""><h3>Selecione uma forma de pagamento: </h3></label>
+
+                        <select name="pagamento" id="idpagamento">
+                            <option value=""></option>
+                            <option value="credito">Cartão de crédito</option>
+                            <option value="debito">Cartão de débito</option>
+                            <option value="pix">Pix</option>
+                            <option value="boleto">Boleto bancário</option>
+                           
+                        </select>
+            </div>
+        </div>
+        
+        <div class="co-pedido">
+            <div class="titulo-pedido"><h2>RESUMO DO PEDIDO</h2></div>
+            <div class="conjunto">
+                <div class="nomes"><h3>Ark Survival Ascended</h3><h3>Hollow Knight</h3><h3>God of War</h3><h3>Elden Ring</h3><h3>Hogwarts Legacy</h3><h3>Euro Truck</h3><h3>Grand Theft Auto V</h3></div>
+                <div class="precos">
+                    <h3>R$ 220,90</h3>
+                    <h3>R$ 46,99</h3>
+                    <h3>R$ 199,90</h3>
+                    <h3>R$ 229,90</h3>
+                    <h3>R$ 249,90</h3>
+                    <h3>R$ 61,99</h3>
+                    <h3>R$ 109,89</h3>
+                </div>
+                
+            </div>
+            <div class="total">
+                <div><h2>TOTAL:</h2></div>
+                <div class="valor"><h2>R$ 1.120,46</h2></div>
+            </div>
+            <div>
+                <input type="submit" value="Finalizar Pagamento" class="finalizar"  onclick="finalizado(); return false" > 
+            </div>
+    </div>
+    <script>
+        function finalizado(){
+        var nome = document.getElementById('nome-f').value;
+        var email = document.getElementById('email-f').value;
+        var cpf = document.getElementById('cpf').value;
+        var forma = document.getElementById('idpagamento').value;
+
+        if(nome == '') {
+            alert('Preencha o campo Nome.');
+            document.getElementById("nome-f").focus();
+            return false
+        }
+        if(email == '') {
+            alert('Preencha o campo Email.');
+            document.getElementById("email-f").focus();
+            return false
+        }
+        if(cpf == ''){
+            alert('Preencha o campo CPF.')
+            document.getElementById("cpf").focus();
+            return false
+        }
+        if(forma == '') {
+            alert('Selecione uma forma de pagamento.');
+            document.getElementById("forma").focus();
+            return false
+        }
+        if (nome !="" && email !="" && cpf !="" && forma !="")
+            alert('Compra finalizada!')
+            location.href="tela_principal.html"
+
+        }
+
+
+
+
+
+
+
+
+    </script>

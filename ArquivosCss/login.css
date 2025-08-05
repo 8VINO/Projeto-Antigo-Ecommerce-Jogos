@@ -1,0 +1,88 @@
+@font-face{
+font-family: 'gamesMa';
+src:url(../Fontes/Silkscreen-Bold.ttf) format('truetype')
+} 
+
+
+
+.quadro-login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 35px;
+    background: #171a21;
+    border-radius: 20px;
+    box-shadow: 0px 10px 40px black;
+    
+}
+
+.quadro-login h1{
+    color: #66c0f4;
+    font-family: 'gamesMa', sans-serif;
+    font-weight: 800;
+    margin: 0;
+}
+.campos{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 10px;
+    width: 100%;
+}
+.campos input{
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background: #c7d5e0;
+    color: #171a21;
+    font-size: 12pt;
+    box-shadow: 0px 10px 40px rgb(78, 64, 64);
+    outline: none;
+}
+.campos label{
+    color: #c7d5e0;
+    margin-bottom: 10px;
+    font-family: 'gamesMi'
+}
+.campos input::placeholder{
+    color: #2a475e;
+    font-family: 'gamesMi'
+}
+
+.botao-login{
+    width: 100%;
+    padding: 16px 0px;
+    margin: 25px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #2a475e;
+    cursor: pointer;
+    background: #66c0f4;
+    box-shadow: 0px 10px 100px 10px #2a475e;
+    font-family: 'gamesMa';
+}
+.esqueci{
+    display: inline-block;
+    box-sizing: border-box;
+    margin-top: 10px;
+    margin-right: auto;
+    text-decoration: none;
+    color: #66c0f4;
+    font-family: 'gamesMi'
+}
+.novo{
+    margin-top: 10px;
+    display: inline-block;
+    box-sizing: border-box;
+    margin-left: auto;
+    text-decoration: none;
+    color: #66c0f4;
+    font-family: 'gamesMi'
+}
